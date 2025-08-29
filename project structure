@@ -1,0 +1,28 @@
+# Clone your empty repository
+git clone https://github.com/yourusername/textoslides.git
+cd textoslides
+
+# Create project structure
+mkdir public
+mkdir server
+mkdir docs
+
+# Create all the files
+touch README.md
+touch LICENSE
+touch package.json
+touch CONTRIBUTING.md
+touch .env.example
+touch .gitignore
+
+# Frontend files
+touch public/index.html
+touch public/style.css  
+touch public/app.js
+
+# Backend files
+touch server/index.js
+
+# Documentation
+touch docs/technical-architecture.md
+touch docs/implementation-summary.md
